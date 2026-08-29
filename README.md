@@ -104,8 +104,8 @@ The analysis identified:
 
 -   **99,441 unique orders**
 -   **96,096 unique customers**
--   Total revenue of approximately **16.01 million**
--   Average Order Value of approximately **160.99**
+-   Total revenue of approximately **20.47 million**
+-   Average Order Value of approximately **205.86**
 
 Order-status analysis showed that delivered orders make up the large
 majority of orders.
@@ -137,8 +137,8 @@ delivery date with the estimated delivery date.
 
 The analysis found:
 -   **8,715 late deliveries**
--   **7.91% late deliveries**
--   **92.09% delivered before the estimated date**
+-   **8.11% late deliveries**
+-   **91.89% delivered before the estimated date**
 
 ------------------------------------------------------------------------
 
