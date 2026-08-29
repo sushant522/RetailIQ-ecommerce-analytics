@@ -93,7 +93,6 @@ Important cleaning and preparation steps included:
 -   Combining customer, order, product, payment, review, seller, and
     geolocation information.
 
-Because a single order can contain multiple items, order-level metrics use distinct order_id where appropriate.
 ------------------------------------------------------------------------
 
 ## 4. Exploratory Data Analysis
@@ -141,8 +140,6 @@ The analysis found:
 -   **7.91% late deliveries**
 -   **92.09% delivered before the estimated date**
 
-Delivery performance was also investigated across time, product
-categories, and customer regions.
 ------------------------------------------------------------------------
 
 ## 3. Feature Engineering
@@ -439,6 +436,8 @@ Business Recommendations**
 The final goal is not only to understand historical e-commerce
 performance, but also to use machine learning to identify delivery-risk
 patterns and turn those findings into actionable operational decisions.
+
+------------------------------------------------------------------------
 
 👨‍💻 Author
 Sushant Kumar
